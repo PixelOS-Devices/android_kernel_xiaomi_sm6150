@@ -34,6 +34,24 @@
       "parentUuid": "febf9f40_d33e7a96",
       "revId": "cf26b1a85c1c0d7438bfd5af9b5ec6b908326dc0",
       "serverId": "58543e18-2196-4633-8043-7787712585ad"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f43256aa_9854e6eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 1000151
+      },
+      "writtenOn": "2026-11-26T15:58:20Z",
+      "side": 1,
+      "message": "Hey! Any progress on LN8000 support so far?",
+      "parentUuid": "0e605b50_650f2330",
+      "revId": "cf26b1a85c1c0d7438bfd5af9b5ec6b908326dc0",
+      "serverId": "58543e18-2196-4633-8043-7787712585ad"
     }
   ]
 }
